@@ -1,0 +1,11 @@
+{
+  "required": false,
+  "package": "com.veloblur.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "ParticleEngineMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}
